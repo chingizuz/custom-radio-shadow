@@ -1,0 +1,109 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    font-family: "Inter", sans-serif;
+}
+
+.page {
+    min-height: 100svh;
+    background: #dfe3e8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 35px;
+}
+
+.center {
+    max-width: 420px;
+    width: 100%;
+    text-align: center;
+}
+
+.title {
+    margin-bottom: 25px;
+    color: #4b6cb7;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.txt {
+    margin-bottom: 25px;
+    font-size: 17px;
+    color: #646464;
+}
+
+.form {
+    background: #e3e6eb;
+    padding: 35px 30px;
+    border-radius: 20px;
+    box-shadow:
+        8px 8px 20px #bcc1c6,
+        -8px -8px 20px #ffffff;
+}
+
+.row {
+    margin-bottom: 18px;
+}
+
+.inp {
+    display: none;
+}
+
+/* Label */
+.l {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 10px;
+    border-radius: 14px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.25s;
+    user-select: none;
+}
+
+/* Outer circle */
+.c {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: linear-gradient(145deg, #ffffff, #c9ced4);
+    box-shadow:
+        6px 6px 14px #b7bcc1,
+        -6px -6px 14px #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.25s;
+}
+
+/* Inner dot */
+.dot {
+    width: 18px;
+    height: 18px;
+    background: #4b6cb7;
+    border-radius: 50%;
+    transform: scale(0);
+    transition: 0.25s ease;
+}
+
+/* When active */
+.inp:checked + .l {
+    background: #e5e9ef;
+    box-shadow:
+        inset 4px 4px 12px #b9bec3,
+        inset -4px -4px 12px #ffffff;
+    color: #4b6cb7;
+}
+
+.inp:checked + .l .c {
+    background: linear-gradient(145deg, #d8dde2, #f3f3f3);
+    box-shadow:
+        inset 4px 4px 10px #b9bec3,
+        inset -4px -4px 10px #ffffff;
+}
+
+/* Activate inner dot */
+.inp:checked + .l .dot {
+    transform: scale(1);
+}
